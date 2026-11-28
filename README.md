@@ -174,3 +174,15 @@ The Executive Summary dashboard highlights the following key metrics:
 | Average Rating | 3.9 |
 | Total Outlets | 10 |
 | Total Categories | 16 |
+
+
+## Key Business Insights
+
+Based on the analysis of BlinkIT grocery sales data, the following insights were identified:
+
+1. **Top-Selling Item Type:** Fruits & Vegetables generate the highest sales among all item types.
+2. **Fat Content Analysis:** Low Fat products generate higher sales compared to Regular products.
+3. **Item Size Analysis:** Medium-sized items contribute the highest sales.
+4. **Outlet Location Analysis:** Tier 3 outlets generate the highest sales among location tiers.
+5. **Outlet Type Analysis:** Supermarket Type 1 records the highest sales among outlet types.
+6. **Outlet Establishment Analysis:** Outlets established in 2018 show the highest sales among establishment-year categories.
