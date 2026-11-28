@@ -72,3 +72,14 @@ The Power BI report contains three interactive pages:
 
 ## Author
 Harshit Parmar
+
+## Dashboard Screenshots
+
+### 1. Executive Summary
+![Executive Summary](powerbi/Executive_Summary.png)
+
+### 2. Product & Outlet Analysis
+![Product & Outlet Analysis](powerbi/Product_Outlet_Analysis.png)
+
+### 3. Outlet Performance
+![Outlet Performance](powerbi/Outlet_Performance.png)
