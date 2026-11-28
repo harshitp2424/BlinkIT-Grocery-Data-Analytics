@@ -83,3 +83,63 @@ Harshit Parmar
 
 ### 3. Outlet Performance
 ![Outlet Performance](powerbi/Outlet_Performance.png)
+
+
+## Project Workflow
+
+The project follows an end-to-end data analytics workflow:
+
+1. **Data Collection:** Load the raw BlinkIT grocery sales dataset.
+2. **Data Inspection:** Examine dataset structure, columns, data types, and missing values.
+3. **Data Cleaning:** Handle missing values, duplicates, and inconsistencies using Python.
+4. **Exploratory Data Analysis (EDA):** Analyze sales, product categories, outlet characteristics, and customer ratings.
+5. **SQL Analysis:** Perform business queries using MySQL to extract meaningful insights.
+6. **Excel Analysis:** Organize data and analyze key performance indicators.
+7. **Power BI Visualization:** Build interactive dashboards to present business performance.
+8. **Business Insights:** Identify trends and opportunities for better business decisions.
+
+
+## Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/harshitp2424/BlinkIT-Grocery-Data-Analytics.git
+cd BlinkIT-Grocery-Data-Analytics
+```
+
+### 2. Set Up Python Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run Python Notebooks
+
+```bash
+jupyter notebook
+```
+
+Open the notebooks inside the `notebook` folder and run them in sequence.
+
+### 5. Run SQL Analysis
+
+- Open MySQL Workbench.
+- Execute the SQL scripts inside the `sql` folder in sequence.
+- Explore the business analysis queries.
+
+### 6. Open Power BI Dashboard
+
+Open `powerbi/BlinkIt_Dashboard.pbix` using Power BI Desktop.
