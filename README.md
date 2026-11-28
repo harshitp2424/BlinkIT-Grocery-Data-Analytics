@@ -143,3 +143,34 @@ Open the notebooks inside the `notebook` folder and run them in sequence.
 ### 6. Open Power BI Dashboard
 
 Open `powerbi/BlinkIt_Dashboard.pbix` using Power BI Desktop.
+
+
+## Key Performance Indicators (KPIs)
+
+The Executive Summary dashboard highlights the following key metrics:
+### Executive Summary dashboard - KPIs
+
+| KPI | Value |
+|---|---:|
+| Total Sales | 1.20M |
+| Average Rating | 3.92 |
+| Total Outlets | 10 |
+| Total Items | 1,553 |
+
+### Product & Outlet Analysis – KPIs
+
+| KPI | Value |
+|---|---:|
+| Average Rating | 3.92 |
+| Average Visibility | 0.07 |
+| Average Weight | 12.88 |
+| Total Categories | 16 |
+
+### Outlet Performance – KPIs
+
+| KPI | Value |
+|---|---:|
+| Average Sales per Outlet | 20.17K |
+| Average Rating | 3.9 |
+| Total Outlets | 10 |
+| Total Categories | 16 |
